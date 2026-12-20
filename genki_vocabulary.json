@@ -1774,6 +1774,7 @@
 {"id":1771,"lesson":15,"kana":"わりびきけん","kanji":"割引券","ru":"купон на скидку","pos":"noun","category":"other","confuseWith":[809,1090,280]},
 {"id":1772,"lesson":12,"kana":"わるい","kanji":"悪い","ru":"плохой","pos":"i-adj","category":"other","confuseWith":[1760,10,12]},
 {"id":1773,"lesson":23,"kana":"わるぐちをいう","kanji":"悪口を言う","ru":"злословить; говорить гадости за спиной","pos":"verb","category":"health","confuseWith":[1228,84,366]},
-{"id":1774,"lesson":18,"kana":"ワンルームマンション","kanji":"-","ru":"квартира-студия","pos":"noun","category":"other","confuseWith":[1759,180,319]}
+{"id":1774,"lesson":18,"kana":"ワンルームマンション","kanji":"-","ru":"квартира-студия","pos":"noun","category":"other","confuseWith":[1759,180,319]},
+{"id":1775,"lesson":100,"kana":"piiiiid","kanji":"-","ru":"hehehe test xuy","pos":"noun","category":"other","confuseWith":[1759,180,319]}
 ]
 }
