@@ -1,5 +1,5 @@
 {
-"version": 1,
+"version": 1.0,
 "words": [
 {"id":1,"lesson":22,"kana":"あいかわらず","kanji":"相変わらず","ru":"как обычно; по-прежнему","pos":"adv","category":"other","confuseWith":[423,6,928]},
 {"id":2,"lesson":23,"kana":"あいさつ","kanji":"-","ru":"приветствие","pos":"noun","category":"other","confuseWith":[23,106,199]},
